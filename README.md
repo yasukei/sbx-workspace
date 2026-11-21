@@ -15,8 +15,8 @@ gh repo clone yasukei/sbx-workspace
 cd sbx-workspace
 
 # Start a new sandbox in clone mode
-DOCKER_SANDBOXES_ROOT_SIZE=40g \
-DOCKER_SANDBOXES_DOCKER_SIZE=20g \
+DOCKER_SANDBOXES_ROOT_SIZE=50g \
+DOCKER_SANDBOXES_DOCKER_SIZE=50g \
 sbx run shell \
   --clone \
   --kit sbx/claude-mixin \
