@@ -25,8 +25,8 @@ sbx run shell \
   --kit "git+https://github.com/yasukei/sbx-kits.git#dir=network" \
   --kit "git+https://github.com/yasukei/sbx-kits.git#dir=claude-config" \
   --kit "git+https://github.com/yasukei/sbx-kits.git#dir=codex-config" \
-  --cpus 8 \
-  --memory 32g \
+  --cpus 4 \
+  --memory 16g \
   --name "sbx-workspace-$(date +%Y%m%d)"
 ```
 
