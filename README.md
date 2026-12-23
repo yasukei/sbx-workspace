@@ -51,7 +51,7 @@ agy models
 
 # Set up yasukei/agent-skills
 #   Claude: /plugin -> loaded automatically from claude.ai
-#   Codex:  /plugins -> add 'yasukei/agent-skills' via 'Add Marketplace' -> install the plugin
+#   Codex:  codex plugin marketplace add yasukei/agent-skills
 #   agy:    agy plugin install https://github.com/yasukei/agent-skills
 
 # Set the default model and effort level
