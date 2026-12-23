@@ -21,10 +21,12 @@ sbx run shell \
   --clone \
   --kit sbx/claude-mixin \
   --kit sbx/codex-mixin \
+  --kit sbx/antigravity-mixin \
   --kit "git+https://github.com/yasukei/sbx-kits.git#dir=base" \
   --kit "git+https://github.com/yasukei/sbx-kits.git#dir=network" \
   --kit "git+https://github.com/yasukei/sbx-kits.git#dir=claude-config" \
   --kit "git+https://github.com/yasukei/sbx-kits.git#dir=codex-config" \
+  --kit "git+https://github.com/yasukei/sbx-kits.git#dir=agy-config" \
   --cpus 4 \
   --memory 16g \
   --name "sbx-workspace-$(date +%Y%m%d)"
@@ -42,13 +44,20 @@ sbx run shell \
 claude auth status --text
 codex login status
 
+# Log in to Antigravity CLI (agy) and check that it works
+# (sbx's credential mechanism only covers a Gemini API key, not a Google account login)
+agy login
+agy models
+
 # Set up yasukei/agent-skills
 #   Claude: /plugin -> loaded automatically from claude.ai
 #   Codex:  /plugins -> add 'yasukei/agent-skills' via 'Add Marketplace' -> install the plugin
+#   agy:    agy plugin install https://github.com/yasukei/agent-skills
 
 # Set the default model and effort level
 #   Claude: /model and /effort
 #   Codex:  /model
+#   agy:    /model
 ```
 
 ## Tests
